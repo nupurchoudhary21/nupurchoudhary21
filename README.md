@@ -1,6 +1,7 @@
 ## About Me:
 <img src="https://user-images.githubusercontent.com/74038190/213760705-0d5bf320-4f43-4352-b74b-0889ae726bf7.gif" width="300">   <img src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" width="160" />
-👋 Hi, I'm Nupur Choudhary
+
+### 👋 Hi, I'm Nupur Choudhary
 
 ### 💻 BTech CSE Student | Web Developer | AI/ML Enthusiast
 
